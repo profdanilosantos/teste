@@ -77,9 +77,9 @@ git pull <repositório-remoto>
 
 
 9. Git revert
-Às vezes, precisamos desfazer as alterações que fizemos. Existem várias maneiras de se desfazer as alterações em nosso espaço de trabalho local ou remotamente 
+Às vezes, precisamos desfazer as alterações que fizemos. Existem várias maneiras de se desfazer as alterações em nosso espaço de trabalho local ou remotamente
 
-Para ver nosso histórico de commits, primeiro, precisamos usar 
+Para ver nosso histórico de commits, primeiro, precisamos usar
 git log --oneline
 
 Precisamos apenas especificar o código hash ao lado do commit que desejamos desfazer:
@@ -99,4 +99,3 @@ git fetch
 Por fim, faça o merge da sua branch do recurso em dev:
 
 git merge <nome-da-branch-com-o-recurso>
-
